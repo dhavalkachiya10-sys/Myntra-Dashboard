@@ -53,21 +53,7 @@ This project is designed to:
 - Write DAX measures for orders, revenue, quantity and size-wise stock
 - Use `Top N` filters, slicers and page navigation to build an easy-to-read report
 - Present sales, products and customers by brand, category and city tier
-
----
-
-## 🖼️ Project Preview
-
-<div align="center">
-
-### 📌 Page 1 — Sales Overview
-![Sales Overview](Sales_Overview.png)
-
-### 🛍️ Page 2 — Product Analysis
-![Product Analysis](Product_Analysis.png)
-
-</div>
-
+  
 ---
 
 ## 🎯 Problem Statement
@@ -231,8 +217,6 @@ Each CSV is loaded with the same pattern:
 
 ### 📌 7. Page 1 — Sales Overview
 
-![Sales Overview](Sales_Overview.png)
-
 | Visual | Type | Fields | Shows |
 |--------|------|--------|-------|
 | Total Orders | Card | `Total Orders` | **1,80,000** |
@@ -246,8 +230,6 @@ Each CSV is loaded with the same pattern:
 ---
 
 ### 🛍️ 8. Page 2 — Product Analysis
-
-![Product Analysis](Product_Analysis.png)
 
 | Visual | Type | Fields | Shows |
 |--------|------|--------|-------|
