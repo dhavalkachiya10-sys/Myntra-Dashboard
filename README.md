@@ -330,11 +330,7 @@ These are observations from reading the report and data model, offered as ideas 
 |------|-------------|------------|
 | 💰 **Revenue includes cancelled and returned orders** | `Total Revenue` sums `Net Revenue` for all statuses. Cancelled (₹297.7M) and Returned (₹297.2M) orders account for about half of the ₹1,188.95M. | Add a measure for revenue from Delivered and Shipped orders only (about ₹594M). |
 | 📅 **Monthly trend looks like a drop** | The Monthly Orders chart adds up the same month across years. January – April include three years of data (2023, 2024 and 2025) while May – December include only two, so orders appear to fall from about 19K to 13K. Each month of 2023 and 2024 actually has about 6,000 – 6,700 orders. | Show a Year-Month axis or add a Year slicer so months are compared like for like. |
-| 🔤 **Order Date stored as text** | Dates appear in mixed formats (`2023-02-02`, `21-02-2025`, `03/30/2025`), and 5,323 rows cannot be read by a standard date parser. A few hundred orders also land in months after April 2025, which looks like a parsing artefact. | Convert `Order Date` to a true date type in Power Query and build a proper date table. |
-| 📊 **Very even distributions** | Order status (about 25% each), city revenue (₹147M – ₹150M per city) and payment modes are almost perfectly even, which suggests a synthetic dataset. | Mention in the README or report that the data is sample data. |
-| 🔗 **Inactive relationships** | The link from Orders Master to Product Catalog is inactive, so size measures only work through catalog fields such as `Category`. | Activate the link, or use `USERELATIONSHIP` in the measures. |
 | 📁 **Local file paths** | The sources point to `E:\Power bi project\Myntra Dashboard\Dataset\*.csv`, so the report cannot refresh on another computer. | Update the data source paths (Home → Transform data → Data source settings). |
-| 🏷️ **Chart titles** | "Top 5 Category-Wise Total Product Across Sizes" shows catalog size units, not ordered quantity. | Retitle it, e.g. "Top 5 Categories — Catalog Units by Size". |
 
 ---
 
